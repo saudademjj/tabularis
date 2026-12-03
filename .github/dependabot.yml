@@ -12,3 +12,6 @@ updates:
       default-days: 7
     labels:
       - "dependencies"
+
+# test ci 1
+# test ci 2
