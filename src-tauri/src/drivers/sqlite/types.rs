@@ -81,3 +81,6 @@ pub fn get_data_types() -> Vec<DataTypeInfo> {
         },
     ]
 }
+
+// test labeler sqlite 1
+// test labeler sqlite 2
